@@ -11,7 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@slack/client": "^3.8.1",
+    "@slack/client": "^5.0.2",
     "figlet": "^1.2.0",
     "glob": "^7.1.1",
     "node-glob": "^1.2.0",
@@ -24,9 +24,9 @@
     "wolfram-alpha": "^0.6.0"
   },
   "devDependencies": {
-    "eslint": "^4.18.2",
+    "eslint": "^9.39.2",
     "eslint-config-airbnb-base": "^11.0.0",
     "eslint-plugin-import": "^2.2.0",
-    "mocha": "^3.2.0"
+    "mocha": "^11.7.5"
   }
 }
